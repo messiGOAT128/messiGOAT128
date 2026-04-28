@@ -1,4 +1,4 @@
-**# 💫 About Me:
+💫 About Me:
 Soy Oscar Ernesto Lopez Lopez<br>tengo 17 años <br>quiero terminar mis año de carrera <br>me gusta el futbol<br>mi comida favorita es las la sopa de pollo 
 
 
